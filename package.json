@@ -1,0 +1,22 @@
+{
+  "name": "seal-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "篆刻刀法与钤印效果预览系统 (WebGL2 + TypeScript + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "smoke": "tsx test/smoke.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "playwright": "^1.65.2",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  }
+}

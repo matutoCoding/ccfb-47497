@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23b2221f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff4e6' font-family='serif'%3E%E5%8D%B0%3C/text%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>石语·篆刻刀法与钤印预览系统</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-seal">石語</div>
+          <div>
+            <h1>石语篆刻</h1>
+            <p>刀法 · 钤印预览工作台</p>
+          </div>
+        </div>
+        <nav id="nav"></nav>
+        <div class="sidebar-foot">
+          <label class="threshold-box">
+            细线预警阈值
+            <div class="threshold-row">
+              <input id="min-width" type="number" min="0.1" step="0.05" />
+              <span>mm</span>
+            </div>
+          </label>
+          <p class="hint">同种子 + 同参数 → 高度场与钤印完全可复现</p>
+        </div>
+      </aside>
+      <main id="view"></main>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
