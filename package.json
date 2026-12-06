@@ -1,0 +1,19 @@
+{
+  "name": "seal-carving-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "selftest": "node --experimental-strip-types scripts/selftest.ts",
+    "e2e": "node --experimental-strip-types scripts/e2e.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
